@@ -19,5 +19,5 @@
 git clone https://github.com/ArsTerA/GravityJumpsASCII
 2. Перейдите в папку с проектом:
 cd GravityJumpsASCII
-3. Запустите файл Lab1.py:
+3. Запустите файл Lab0.py:
 python Lab0.py
